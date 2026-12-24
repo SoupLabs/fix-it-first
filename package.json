@@ -1,0 +1,12 @@
+{
+  "name": "fix-it-first",
+  "version": "1.0.0",
+  "description": "Fix common computer problems one question at a time",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  }
+}

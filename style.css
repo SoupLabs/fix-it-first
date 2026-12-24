@@ -1,0 +1,24 @@
+:root { --ink: #131a33; --soft: #525b7a; --page: #eef1fb; --blue: #1f3fae; --line: #c3cbe6; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--page); color: var(--ink); font: 18px/1.5 system-ui, sans-serif; }
+header { display: flex; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 64px); }
+header a { color: inherit; }
+header a:first-child { font-weight: 700; text-decoration: none; }
+main { max-width: 860px; margin: 0 auto; padding: clamp(24px, 7vh, 80px) 20px 64px; }
+h1 { margin: 0 0 12px; font-size: clamp(32px, 5.4vw, 52px); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+h1:focus { outline: none; }
+p { margin: 0 0 16px; max-width: 60ch; }
+.how, .problem { color: var(--soft); }
+.problem { font-size: 16px; }
+button { font: inherit; color: inherit; cursor: pointer; border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 12px 20px; }
+button:hover { border-color: var(--blue); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.problems { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 32px; }
+.problems button { text-align: left; padding: 22px; font-size: 20px; font-weight: 600; }
+.answers { display: flex; gap: 12px; margin: 36px 0 28px; }
+.answers button { flex: 0 1 180px; padding: 18px; font-size: 22px; font-weight: 650; background: var(--blue); border-color: var(--blue); color: #fff; }
+.answers button:hover { background: #162f86; }
+.small { display: flex; flex-wrap: wrap; gap: 10px; }
+.small button { font-size: 16px; padding: 8px 16px; }
+.ending { font-size: 22px; line-height: 1.45; }
+pre { margin: 28px 0 16px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 8px; font: 15px/1.6 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; }
